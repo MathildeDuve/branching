@@ -1,0 +1,21 @@
+/*Variabler*/
+$primary-color: #0A3323;
+$secondary-color: #7B1D26;
+$bg-color: #FFFAF2;
+$footer-color: #839958;
+$hover-color: #490007;
+
+@mixin flex ($justify: center){
+    display: flex;
+    justify-content: $justify;
+    align-items: center;
+}
+
+@mixin btn ($bg-color: $secondary-color, $btn-padding: 0.8em 1em, ){
+    background-color: $bg-color;
+    padding: $btn-padding;
+    border-radius: 8px;
+    color: #FFFAF2;
+    text-decoration: none;
+    text-align: center;
+}
